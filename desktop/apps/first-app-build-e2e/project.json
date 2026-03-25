@@ -1,0 +1,9 @@
+{
+  "name": "first-app-build-e2e",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "application",
+  "sourceRoot": "apps/first-app-build-e2e/src",
+  "implicitDependencies": ["first-app-build"],
+  "// targets": "to see all targets run: nx show project first-app-build-e2e --web",
+  "targets": {}
+}
