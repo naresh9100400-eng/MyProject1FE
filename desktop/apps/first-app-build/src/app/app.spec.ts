@@ -24,4 +24,3 @@ import 'jest-preset-angular/setup-jest';
 // Alternatively, you can also add global variables to this file, but if you do, please make sure to clear them out between tests to avoid memory leaks. You can also
 // import any additional files to be included in the test suite, such as a test
 // setup file.
-// jest-preset-angular adds jest global variables, but you can also add your own here if needed
