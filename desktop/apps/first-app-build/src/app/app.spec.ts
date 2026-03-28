@@ -15,4 +15,9 @@ describe('App', () => {
     const compiled = fixture.nativeElement as HTMLElement;
     expect(compiled.querySelector('h1')?.textContent).toContain('Welcome first-app-build');
   });
-});
+});// --- IGNORE ---
+
+// This file is required by karma.conf.js and loads recursively all the .spec and framework files
+
+// You can add more matchers to Jasmine and make them available in all tests via a helper file
+import 'jest-preset-angular/setup-jest';
